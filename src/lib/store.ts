@@ -315,7 +315,7 @@ export const DEFAULTS: Data = {
     whatsapp: "917498422234",
     address:
       "Thamkewadi Phata, Kolhapur–Ratnagiri Highway, Gogave–Bambavade, Taluka Shahuwadi, Kolhapur, Maharashtra, India",
-    instagram: "",
+    instagram: "https://www.instagram.com/swami_mangal_dham/",
     mapQuery: "Thamkewadi Phata, Bambavade, Shahuwadi, Kolhapur",
   },
   settings: {
@@ -412,6 +412,9 @@ function read(): Data {
   try {
     const raw = localStorage.getItem(KEY);
     cache = raw === null ? DEFAULTS : dataSchema.parse(JSON.parse(raw));
+    if (cache.contact.instagram === "") {
+      cache = { ...cache, contact: { ...cache.contact, instagram: DEFAULTS.contact.instagram } };
+    }
   } catch {
     cache = DEFAULTS;
   }
