@@ -52,3 +52,8 @@ belong to this project, so change one only when the user asks for a different
 standard. Only Oxlint loads `tools/oxlint/`, `@cloudflare/oxlint-config`,
 `@oxlint/plugins` and `oxlint-tsgolint`, so keep them even when a tool reports
 them unused.
+
+## Existing site
+- Preserve the imported site's pages and browser-local demonstration behavior for presentation-only requests; production data and authentication are separate work.
+- Render navigation drawers and gallery dialogs through Radix portals so ancestor animations cannot change their viewport positioning.
+- Keep imported media in asset pointers rather than binary repository files.

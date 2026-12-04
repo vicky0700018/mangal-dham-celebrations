@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "Existing TanStack app",
+    "outcome": "Preserve all original pages",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "schema",
+    "source": "No database detected",
+    "outcome": "Not applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "Browser-local demo data",
+    "outcome": "Preserve existing demo store",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "auth identities",
+    "source": "Hard-coded demo login only",
+    "outcome": "Do not copy exposed credentials; retain clearly labelled demo access",
+    "status": "pending",
+    "next_action": "Production authentication was not present in source"
+  },
+  {
+    "capability": "authorization",
+    "source": "Local demo session",
+    "outcome": "Demo only; no production access boundary",
+    "status": "pending",
+    "next_action": "Requires separate secure-login work"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Three bundled venue images",
+    "outcome": "Preserve through asset pointers",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "external providers",
+    "source": "Google Maps, WhatsApp and remote photos",
+    "outcome": "Preserve links and images",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "public endpoints",
+    "source": "None detected",
+    "outcome": "Not applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "callbacks",
+    "source": "None detected",
+    "outcome": "Not applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "webhooks",
+    "source": "None detected",
+    "outcome": "Not applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "schedules",
+    "source": "None detected",
+    "outcome": "Not applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "secrets",
+    "source": "Exposed demo credential in source",
+    "outcome": "Excluded",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "cutover",
+    "source": "Existing Vercel site",
+    "outcome": "No changes to original hosting or GitHub sync",
+    "status": "pending",
+    "next_action": "User controls deployment"
+  },
+  {
+    "capability": "verification",
+    "source": "Navigation and gallery",
+    "outcome": "Route test and lint pass; navigation, category filters, viewer fit, next/previous and close verified at 320,390,768,1440px with no runtime errors.",
+    "status": "verified",
+    "next_action": ""
+  }
+]
